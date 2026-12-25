@@ -1,4 +1,5 @@
-Simple Python Chatbot
+Simple Python Chatbot:
+
 About the Project
 Simple Python Chatbot is a beginner-friendly, text-based chatbot developed using Python. It interacts with users and provides predefined responses to common messages.
 
